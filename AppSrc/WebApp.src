@@ -157,39 +157,60 @@ Object oWebApp is a cWebApp
     Object oBottomPanel is a cWebPanel
         Set peRegion to prBottom
         Set piColumnCount to 12
-        WebSetResponsive piColumnCount rmMobile to 3
-        
-        Object oFooterHtml is a cWebHtmlBox
-            Set piColumnIndex to 0
-            Set piColumnSpan to 9
-            Set pbFillHeight to True  
-            WebSetResponsive piColumnSpan rmMobile to 2       // misma altura que la imagen
-            Set psHtml to ;
-            ("<div style='height:100%; display:flex; align-items:flex-end; " + ;
-             "justify-content:flex-start; padding:0 5px 4px 5px; box-sizing:border-box;'>" + ;
-             "<span style='display:inline-block; " + ;
-             "font-family:Segoe UI, Roboto, Helvetica, Arial, sans-serif; " + ;
-             "font-weight:600; font-size:clamp(16px, 2.5vw, 22px); " + ;
-             "letter-spacing:0.04em; line-height:1.3; text-wrap:balance; " + ;
-             "color:#FF6A00; " + ;
-             "background:linear-gradient(90deg, #FFA040 0%, #FF6A00 35%, #111111 100%); " + ;
-             "-webkit-background-clip:text; background-clip:text; " + ;
-             "-webkit-text-fill-color:transparent;'>" + ;
-             "DataFlex Educational Program Framework" + ;
-             "</span></div>")
-        End_Object      
 
-        Object oLogoCesur is a cWebImage
-            Set psUrl to "Images/CESUR_logo_footer_400.png"
-            Set piColumnIndex to 10
-            Set piHeight to 60
-            Set piColumnSpan to 2
-            Set pePosition to wiFit
-            WebSetResponsive piColumnSpan rmMobile to 1
-             WebSetResponsive piColumnIndex rmMobile to 2
+        Object oFooterHtml is a cWebHtmlBox
+            Set piColumnSpan to 12
+            Set pbScroll to False
+
+            Procedure End_Construct_Object
+                String sHtml
+
+                // ---------- ESTILOS ----------
+                Move "<style>" to sHtml
+                // Escritorio: 3 zonas (izquierda | centro | derecha)
+                Append sHtml "#OWEBAPP .AppPie { display:grid; grid-template-columns:1fr auto 1fr; "
+                Append sHtml "grid-template-areas:'izq centro der'; align-items:center; "
+                Append sHtml "column-gap:16px; row-gap:6px; padding:6px 12px; box-sizing:border-box; }"
+                // Izquierda: powered by + logo DataFlex
+                Append sHtml "#OWEBAPP .AppPieIzq { grid-area:izq; justify-self:start; display:flex; align-items:center; gap:8px; }"
+                Append sHtml "#OWEBAPP .AppPieIzq span { font-family:Segoe UI, Roboto, Helvetica, Arial, sans-serif; "
+                Append sHtml "font-size:13px; color:#666666; white-space:nowrap; }"
+                Append sHtml "#OWEBAPP .AppPieIzq img { display:block; height:40px; width:auto; }"
+                // Centro: la frase con degradado
+                Append sHtml "#OWEBAPP .AppPieCentro { grid-area:centro; min-width:0; text-align:center; }"
+                Append sHtml "#OWEBAPP .AppPieCentro span { display:inline-block; "
+                Append sHtml "font-family:Segoe UI, Roboto, Helvetica, Arial, sans-serif; "
+                Append sHtml "font-weight:600; font-size:clamp(16px, 2.5vw, 22px); "
+                Append sHtml "letter-spacing:0.04em; line-height:1.3; text-wrap:balance; color:#FF6A00; "
+                Append sHtml "background:linear-gradient(90deg, #FFA040 0%, #FF6A00 35%, #111111 100%); "
+                Append sHtml "-webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }"
+                // Derecha: logo CESUR
+                Append sHtml "#OWEBAPP .AppPieDer { grid-area:der; justify-self:end; }"
+                Append sHtml "#OWEBAPP .AppPieDer img { display:block; height:52px; width:auto; }"
+                // Movil: las tres zonas en la misma fila, mas compactas
+                Append sHtml "@media (max-width:700px) {"
+                Append sHtml " #OWEBAPP .AppPie { grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr); "
+                Append sHtml "column-gap:8px; padding:6px 8px; }"
+                Append sHtml " #OWEBAPP .AppPieIzq { flex-direction:column; align-items:flex-start; gap:2px; }"
+                Append sHtml " #OWEBAPP .AppPieIzq span { font-size:10px; }"
+                Append sHtml " #OWEBAPP .AppPieIzq img, #OWEBAPP .AppPieDer img { height:30px; max-width:100%; object-fit:contain; }"
+                Append sHtml " #OWEBAPP .AppPieCentro span { font-size:13px; letter-spacing:0.02em; line-height:1.25; }"
+                Append sHtml "}"
+                Append sHtml "</style>"
+
+                // ---------- CONTENIDO ----------
+                Append sHtml "<div class='AppPie'>"
+                Append sHtml "<div class='AppPieIzq'><span>powered by</span>"
+                Append sHtml "<img src='Images/LogoDF.png' alt='DataFlex'></div>"
+                Append sHtml "<div class='AppPieCentro'><span>DataFlex Educational Program Framework</span></div>"
+                Append sHtml "<div class='AppPieDer'><img src='Images/CESUR_logo_footer_400.png' alt='CESUR'></div>"
+                Append sHtml "</div>"
+
+                Set psHtml to sHtml
+                Forward Send End_Construct_Object
+            End_Procedure
         End_Object
-                 
-    End_Object    
+    End_Object
 
     Use SessionManager.wo
     Use Login.wo
