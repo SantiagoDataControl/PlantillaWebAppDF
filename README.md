@@ -1,22 +1,16 @@
-# DataFlex Educational Program Framework
+Plantilla WebApp DF
+Educational Project Statement
 
-*Educational project developed with DataFlex technology.*
+This repository contains work developed within an educational program using DataFlex technology under the DataFlex Educational Program Framework coordinated by Data Access Europe BV.
 
-\---
+The project is intended for learning and demonstration purposes only. It is not production software and is not intended for commercial deployment.
 
-## Educational Project Statement
+Any future commercial or operational use would require a properly licensed DataFlex environment and appropriate coordination with Data Access Europe BV.
 
-> This repository contains work developed within an educational program using DataFlex technology under the \\\*\\\*DataFlex Educational Program Framework\\\*\\\* coordinated by Data Access Europe BV.
+This repository does not constitute certification or endorsement by Data Access Europe BV.
 
-> The project is intended for learning and demonstration purposes only. It is not production software and is not intended for commercial deployment.
+Official DataFlex resources
 
-> Any future commercial or operational use would require a properly licensed DataFlex environment and appropriate coordination with Data Access Europe BV.
-
-> This repository does not constitute certification or endorsement by Data Access Europe BV.
-
-\---
-
-**Official DataFlex resources:** [www.dataflex.dev](https://www.dataflex.dev)
-
+https://www.dataflex.dev
 
 
