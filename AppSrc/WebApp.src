@@ -201,7 +201,7 @@ Object oWebApp is a cWebApp
                 // ---------- CONTENIDO ----------
                 Append sHtml "<div class='AppPie'>"
                 Append sHtml "<div class='AppPieIzq'><span>powered by</span>"
-                Append sHtml "<img src='Images/LogoDF.png' alt='DataFlex'></div>"
+                Append sHtml "<img src='Images/DataFlex_icon_black_RGB.png' alt='DataFlex'></div>"
                 Append sHtml "<div class='AppPieCentro'><span>DataFlex Educational Program Framework</span></div>"
                 Append sHtml "<div class='AppPieDer'><img src='Images/CESUR_logo_footer_400.png' alt='CESUR'></div>"
                 Append sHtml "</div>"

@@ -1,5 +1,5 @@
 Compiling Program: C:\DataFlex Projects\plantilla_futbol_webapp\AppSrc\WebApp.src
-Memory Available: 7483064320
+Memory Available: 11181412352
 1>Use AllWebAppClasses.pkg
 Using pre-compiled package ALLWEBAPPCLASSES.PKG
 Including file: AllWebAppClasses.x64.pkd    (C:\Program Files\DataFlex 25.0\Pkg\AllWebAppClasses.x64.pkd)
@@ -319,7 +319,7 @@ Including file: LoginEncryptionKey.inc    (C:\DataFlex Projects\plantilla_futbol
 36554>                // ---------- CONTENIDO ----------
 36554>                Append sHtml "<div class='AppPie'>"
 36555>                Append sHtml "<div class='AppPieIzq'><span>powered by</span>"
-36556>                Append sHtml "<img src='Images/LogoDF.png' alt='DataFlex'></div>"
+36556>                Append sHtml "<img src='Images/DataFlex_icon_black_RGB.png' alt='DataFlex'></div>"
 36557>                Append sHtml "<div class='AppPieCentro'><span>DataFlex Educational Program Framework</span></div>"
 36558>                Append sHtml "<div class='AppPieDer'><img src='Images/CESUR_logo_footer_400.png' alt='CESUR'></div>"
 36559>                Append sHtml "</div>"
@@ -1573,7 +1573,7 @@ Including file: About.wo    (C:\DataFlex Projects\plantilla_futbol_webapp\AppSrc
 37411>>>                Append sHtml "#OWEBAPP .AboutTxt { box-sizing:border-box; max-width:820px; margin:0 auto; "
 37412>>>                Append sHtml "padding:24px 28px 32px 28px; font-size:16px; line-height:1.55; color:#222222; overflow-wrap:anywhere; }"
 37413>>>                Append sHtml "#OWEBAPP .AboutTxt * { box-sizing:border-box; }"
-37414>>>                Append sHtml "#OWEBAPP .AboutTxt .AbLogo { display:block; width:96px; max-width:100%; height:auto; margin:0 0 20px 0; }"
+37414>>>                Append sHtml "#OWEBAPP .AboutTxt .AbLogo { display:block; height:48px; width:auto; max-width:100%; margin:0 auto 40px auto; }"
 37415>>>                Append sHtml "#OWEBAPP .AboutTxt .AbTitulo { font-size:30px; font-weight:700; line-height:1.25; margin:0 0 28px 0; padding:0; }"
 37416>>>                Append sHtml "#OWEBAPP .AboutTxt .AbTitulo.AbSegundo { margin-top:40px; }"
 37417>>>                Append sHtml "#OWEBAPP .AboutTxt p { margin:0 0 14px 0; padding:0; }"
@@ -1582,7 +1582,7 @@ Including file: About.wo    (C:\DataFlex Projects\plantilla_futbol_webapp\AppSrc
 37420>>>                // Movil
 37420>>>                Append sHtml "@media (max-width:580px) {"
 37421>>>                Append sHtml " #OWEBAPP .AboutTxt { padding:16px 14px 24px 14px; font-size:15px; }"
-37422>>>                Append sHtml " #OWEBAPP .AboutTxt .AbLogo { width:72px; margin-bottom:16px; }"
+37422>>>                Append sHtml " #OWEBAPP .AboutTxt .AbLogo { height:36px; margin-bottom:28px; }"
 37423>>>                Append sHtml " #OWEBAPP .AboutTxt .AbTitulo { font-size:23px; margin-bottom:22px; }"
 37424>>>                Append sHtml " #OWEBAPP .AboutTxt .AbTitulo.AbSegundo { margin-top:32px; }"
 37425>>>                Append sHtml " #OWEBAPP .AboutTxt p.AbEnlace { margin-top:22px; }"
@@ -1593,7 +1593,7 @@ Including file: About.wo    (C:\DataFlex Projects\plantilla_futbol_webapp\AppSrc
 37428>>>                Append sHtml "<div class='AboutTxt'>"
 37429>>>
 37429>>>                // Logo DataFlex
-37429>>>                Append sHtml "<img class='AbLogo' src='Images/LogoDF.png' alt='DataFlex'>"
+37429>>>                Append sHtml "<img class='AbLogo' src='Images/DataFlex_logo_black_RGB.png' alt='DataFlex'>"
 37430>>>
 37430>>>                // Titulo
 37430>>>                Append sHtml "<div class='AbTitulo'>Educational Use Statement</div>"
@@ -2002,7 +2002,7 @@ Including file: SelectJugador.wo    (C:\DataFlex Projects\plantilla_futbol_webap
 37766>Send StartWebApp of oWebApp
 37767>
 Summary
-Memory Available: 7478435840
+Memory Available: 11173072896
 Total Warnings : 0
 Total Errors   : 0
 Total Symbols  : 25251
@@ -2010,6 +2010,6 @@ Total Resources: 0
 Total Commands : 37766
 Total Windows  : 0
 Total Pages    : 0
-Static Data    : 476529
+Static Data    : 476569
 Message area   : 248661
-Total Blocks   : 16902
+Total Blocks   : 16903
